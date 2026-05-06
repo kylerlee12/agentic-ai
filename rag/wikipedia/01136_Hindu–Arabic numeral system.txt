@@ -1,0 +1,9 @@
+# Hindu–Arabic numeral system
+
+The Hindu–Arabic numeral system, sometimes known as Arabic number system, is the system of Latin-script numbers used by almost all the world today. It is a positional notation system. This system has ten basic symbols, they are 0, 1, 2, 3, 4, 5, 6, 7, 8 and 9. It represents numbers in the decimal numeral system. The Hindu–Arabic numeral system was first developed by the Hindu and Arabs. Later in the 16th century in Germany, it was changed and introduced to the rest of the western world by Albrecht Dürer. The Hindu–Arabic numeral system is one of the few numeral systems that use a place value system. This system is now commonly used all over the world.
+
+They originated in India in the 6th or 7th century and were introduced to Europe through the writings of Middle Eastern mathematicians, especially al-Khwarizmi and al-Kindi, about the 12th century. They are very different from previous methods of counting, such as the abacus, and paved the way for the development of algebra. In the past many other systems were used. Fibonacci popularized the Hindu–Arabic numeral system to the western world.
+
+References 
+
+Numbering systems

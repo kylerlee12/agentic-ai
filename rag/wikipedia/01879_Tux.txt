@@ -1,0 +1,11 @@
+# Tux
+
+Tux is a mascot of the Linux operating system; a cartoon penguin made by Larry Ewing in 1996. Wherever he is seen, it means such a system can work with Linux. He is also a character in some video games made for Linux, like Super Tux.
+
+The name "Tux" comes from James Hughes, who named the Linux mascot that as an shortened form of "Torvalds' UniX," as Linus Torvalds was the creator of the Linux kernel. Tux is also an abbreviation of tuxedo.
+
+References 
+
+Linux
+Mascots
+Fictional penguins

@@ -1,0 +1,19 @@
+GMSH PARAMETERS FOR RVE MESH GENERATION
+
+2D RVE (unit cell) - square with circular inclusion:
+- cell_size: side length of square (e.g., 1.0)
+- inclusion_radius: radius of circle. Volume fraction vf = pi*r^2 / cell_size^2 for 2D.
+- mesh_size: characteristic element size. Smaller = finer mesh, more accurate but slower. Typical: 0.05-0.1 for cell_size=1.
+- For vf=0.3, radius = sqrt(0.3/pi) * cell_size ≈ 0.31 * cell_size
+
+3D RVE (unit cell) - cube with spherical inclusion:
+- cell_size: side of cube (e.g., 1.0)
+- inclusion_radius: radius of sphere. vf = (4/3)*pi*r^3 / cell_size^3.
+- For vf=0.2, r = (0.2 * cell_size^3 / ((4/3)*pi))^(1/3)
+- mesh_size: typical 0.1-0.2 for 3D
+
+Physical groups needed for FEniCS:
+- Volume (2D: surface): matrix + inclusion regions
+- Boundaries: for periodic BCs, need matching face pairs (left-right, top-bottom, front-back)
+
+Export format: .msh (Gmsh format) or .xdmf for FEniCSx/DOLFINx.

@@ -1,0 +1,15 @@
+MATERIAL PROPERTIES FOR RVE HOMOGENIZATION
+
+Target properties typically sought in material design:
+- Young's modulus (E): stiffness, units GPa. Typical metals: 70-210 GPa. Polymers: 0.5-5 GPa.
+- Poisson's ratio (nu): lateral strain ratio, dimensionless. Typically 0.2-0.5. Most materials: ~0.3.
+- Shear modulus (G): G = E / (2*(1+nu)). Related to stiffness in shear.
+- Bulk modulus (K): K = E / (3*(1-2*nu)). Compressibility.
+
+For composite RVE (matrix + inclusion):
+- Matrix: usually softer phase (e.g., polymer, aluminum).
+- Inclusion: usually stiffer phase (e.g., fibers, particles, steel).
+- Volume fraction of inclusion (vf): 0 to 1. Higher vf generally increases effective stiffness.
+- Inclusion shape: spherical (isotropic), cylindrical (anisotropic), cubic.
+
+Effective properties depend on: matrix E and nu, inclusion E and nu, volume fraction, inclusion geometry.

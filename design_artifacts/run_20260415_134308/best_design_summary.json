@@ -1,0 +1,31 @@
+{
+  "desired_properties": {
+    "K_target": 90,
+    "reference_strain": 0.001
+  },
+  "computed_properties": {
+    "E_eff": 82.6267,
+    "nu_eff": 0.5213,
+    "G_eff": 27.1567,
+    "K_eff_2d": 86.3021,
+    "inclusion_radius": 0.08860592998056044,
+    "E_inclusion": 104.59884228116181,
+    "nu_inclusion": 0.34626709786707033,
+    "volume_fraction": 0.0247,
+    "method": "analytical_approximation",
+    "K_eff": 86.3021,
+    "reference_strain": 0.001,
+    "reference_stress": 0.08630209999999999,
+    "K_target": 90.0,
+    "K_target_achieved": false
+  },
+  "search_parameters": {
+    "inclusion_radius": 0.08860592998056044,
+    "E_inclusion": 104.59884228116181,
+    "nu_inclusion": 0.34626709786707033,
+    "cell_size": 1.0,
+    "mesh_size": 0.02
+  },
+  "mesh_path": "/Users/kylerjoshualee/agentic_ai/design_artifacts/run_20260415_134308/rve_mesh_design_2.msh",
+  "mesh_image_path": "/Users/kylerjoshualee/agentic_ai/design_artifacts/run_20260415_134308/rve_mesh_design_2.png"
+}

@@ -1,0 +1,14 @@
+# LangChain core and community
+langchain>=0.3.0
+langchain-community>=0.3.0
+
+# FAISS vector store
+faiss-cpu>=1.7.4
+
+# Material RAG framework
+gmsh>=4.11.0
+meshio>=5.0.0
+numpy>=1.20.0
+
+# Wikipedia dataset
+datasets>=2.14.0

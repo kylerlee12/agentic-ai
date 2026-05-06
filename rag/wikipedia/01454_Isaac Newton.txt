@@ -1,0 +1,74 @@
+# Isaac Newton
+
+Sir Isaac Newton (25 December 1643 – 20 March 1726/27) was an English physicist, mathematician and astronomer. He is well known for his work on the laws of motion, optics, gravity, and calculus. In 1687, Newton published a book called the Philosophiæ Naturalis Principia Mathematica in which he presents his theory of universal gravitation and three laws of motion.
+
+Newton built the first practical reflecting telescope in 1668. He also developed a theory of light based on the observation that a prism decomposes white light into the colors of the rainbow. Newton also shares credit with Gottfried Leibniz for the development of calculus. 
+
+Newton's ideas on light, motion, and gravity dominated physics for the next three centuries, until modified by Albert Einstein's theory of relativity.
+
+After being knighted in 1705 because he was Master of the Royal Mint, he was "Sir" Isaac Newton.
+
+Life
+
+Early life 
+Isaac Newton was born (according to the Julian calendar, in use in England at the time) on Christmas Day, 25 December 1642 (N.S. 4 January 1643) "an hour or two after midnight", at Woolsthorpe Manor in Woolsthorpe-by-Colsterworth, a hamlet in the county of Lincolnshire, England. His father, also named Isaac Newton, died three months before his birth. When Newton was three, his mother, Hannah Ayscough, remarried with Reverend Barnabas Smith. Young Newton remained with his maternal grandmother, Margery Ayscough.
+
+From 1655 to 1659, Newton was educated at The King's School, Grantham. When he was seventeen, he was removed from school. His mother tried to make him a farmer, but he did not like that. Henry Stokes, master at The King's School, requested his mother to send him back to school.
+
+In June 1661, he was sent to the University of Cambridge to study.
+
+Discoveries 
+In 1666 Isaac Newton experimented with light, and found that different colors had different refractions. He began lecturing on this topic in 1670.
+
+Newton explained the workings of the universe through mathematics. He described laws of motion and gravitation. These laws are math formulas that explain how objects move when a force acts on them. Newton published his most famous book, Principia, in 1687 while he was a mathematics professor at Trinity College, Cambridge. In the Principia, Newton explained three basic laws that govern the way objects move. He then described his idea, or theory, about gravity. Gravity is the force that causes things to fall down. If a pencil fell off a desk, it will land on the floor, not the ceiling. In his book Newton also used his laws to show that the planets revolve around the suns in orbits that are oval, not round. Newton also discovered diffraction. This led him to enter the field of physics, where he prospered.
+
+Newton's Three Laws Of Motion 
+
+Following are the three laws of motion.
+ The first law (Law of Inertia)
+ Newton's first law of motion states is that an object that is not being pushed or pulled by some force will stay still, or will keep moving in a straight line at a steady speed. It is easy to understand that a rocket will not move unless something pushes or pulls it. It is harder to understand that an object will continue to move without help. Think of the rocket again. If someone is flying a rocket and jumps off before the rocket is stopped, what happens? The rocket continues on until it goes into space. The tendency of an object to remain still, or keep moving in a straight line at a steady speed is called inertia.
+ The second law (Law of Acceleration)
+ The second law explains how a force acts on an object. An object accelerates in the direction the force is moving it. If someone gets on a bicycle and pushes the pedals forward the bicycle will begin to move. If someone gives the bicycle a push from behind, the bicycle will speed up. If the rider pushes back on the pedals the bicycle will slow down. If the rider turns the handlebars, the bicycle will change direction. The formula showing this law is F=m*a, or the force acting on an object is equal to mass times acceleration.
+ The third law (Law of Reciprocal Actions)
+ The third law states that if an object is pushed or pulled, the object will push or pull equally in the opposite direction. If someone lifts a heavy box, they use force to push it up. The box is heavy because it is producing an equal force downward on the lifter’s arms. The weight is transferred through the lifter’s legs to the floor. The floor presses upward with an equal force. If the floor pushed back with less force, the person lifting the box would fall through the floor. If it pushed back with more force the lifter would fly into the air.
+
+One proposed "zeroth law" is the fact that at any instant, a body reacts to the forces applied to it at that instant. Likewise, the idea that forces add like vectors (or in other words obey the superposition principle ), and the idea that forces change the energy of a body, have each been proposed as a "fourth law".
+
+The discovery of the Law of Gravitation 
+
+When most people think of Isaac Newton, they think of him sitting under an apple tree watching an apple fall. Some people believe the apple fell onto his head. Newton understood that what makes things like apples fall to the ground is a specific kind of force — the force we call gravity. Newton thought that gravity was the force of attraction between two objects, such as an apple and the earth. He also thought that an object with more matter exerted the same force on smaller objects as they exerted on it. That meant that the large mass of the earth pulled objects toward it. That is why the apple fell down instead of up, and why people do not float in the air.
+
+Isaac Newton went on thinking about gravity. Before Newton, people thought that only objects near to the earth would fall down. But Newton thought that gravity should not just be limited to the earth and the objects on it. What if gravity went to the moon and beyond?
+
+Newton invented a formula for calculating the force of attraction between two bodies. He used it to calculate the force needed to keep the moon moving around the earth. Then he compared it with the force that made the apple fall downward. After allowing for the fact that the moon is much farther from the earth, and has a much greater mass, he discovered that the forces were the same. The moon is held in an orbit around the earth by the pull of earth’s gravity.
+
+The formula invented by Newton is called the Law of gravitation.
+
+Impact 
+Sir Isaac Newton’s calculations changed the way people understood the universe. No one had been able to explain why the planets stayed in their orbits. What held them up? Less than 50 years before Isaac Newton was born it was thought that the planets were held in place by an invisible shield. Isaac proved that they were held in place by the sun’s gravity. He also showed that the force of gravity was affected by distance and by mass. He was not the first to understand that the orbit of a planet was not circular, but more elongated, like an oval. What he did was to explain how it worked.
+
+Isaac Newton was the first to discover the laws of gravitation and the laws of motion. He also established a new field in mathematics known as calculus, though the German Gottfried Leibniz had developed the ideas at the same time. His work has greatly contributed in the areas of science and mathematics making him one of the most influential scientists in human history and one of the greatest mathematician of all times.
+
+The great physicist, Albert Einstein, thought that Newton's idea of gravity was not completely accurate. He corrected many of the things that Newton did.
+
+Death 
+Isaac Newton died a virgin on in London, England.
+
+He is buried in Westminster Abbey. He set the stage for many famous physicists to come. such as Albert Einstein, James Chadwick, and Stephen Hawking.
+
+References
+
+Other websites 
+
+ What did Isaac Newton invent?
+
+1643 births
+1727 deaths
+English mathematicians
+English physicists
+English science writers
+Fellows of the Royal Society
+People buried in Westminster Abbey
+Presidents of the Royal Society
+British theoretical physicists
+Writers from Lincolnshire

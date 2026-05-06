@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.python-version
+*.egg-info/
+dist/
+build/
+successful_results/*.json
+material_rag/workspace/
+rag/faiss_index/

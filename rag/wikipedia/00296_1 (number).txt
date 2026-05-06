@@ -1,0 +1,29 @@
+# 1 (number)
+
+One (1) is the first natural number, followed by two. The Roman numeral for one is I.
+
+Mathematics 
+In mathematics, 1 is the multiplicative identity. It is sometimes called the "unity". It is also the only number for which these special facts are true:
+ Any number multiplied by 1 equals that number: . For example, .
+ Any number divided by 1 equals that number: . For example, .
+ Any number , other than 0, divided by itself always equals 1: . For example: .
+ 1 cannot be divided by any other number bigger than itself so that the result is a natural number.
+
+In mathematics, 0.999... is a repeating decimal that is equal to 1. Many proofs have been made to show this is correct.
+
+Computer science 
+The number one is important for computer science, because the binary numeral system uses only 1s and 0s to represent numbers. In machine code and many programming languages, one means "true" (or "yes") and zero means "false" (or "no").
+
+Other meanings 
+ In Germany and Austria, one is the grade for "very good". It is the best grade of six possible grades in Germany, and the best of five possible grades in Austria. In the Netherlands, one is the lowest grade, and ten the highest. In Poland, one is also the lowest grade, and the highest is six.
+ In numerology, the number one is a symbol for everything (unity), the beginning, and God.
+
+Related pages 
+
+ Zero
+Mathematical constant
+
+References 
+
+Integers
+Square numbers

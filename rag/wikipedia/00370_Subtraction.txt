@@ -1,0 +1,32 @@
+# Subtraction
+
+Subtraction is the arithmetic operation for finding the difference between two numbers, though it can also be generalized to other mathematical objects such as vectors and matrices. The special names of the numbers in a subtraction expression are, minuend - subtrahend = difference. For example, the expression can be read as "seven minus four equals three," "seven take away four leaves three," or "four from seven leaves three."
+
+If the minuend is less than the subtrahend, the difference will be a negative number. For example, 17 - 25 = -8 . This can be read as "Seventeen minus twenty-five equals negative eight." 
+
+Subtraction is how cash registers determine the change a buyer receives, when the buyer pays with more money than the purchase cost.
+
+Properties
+
+Anti-commutativity
+Subtraction is anti-commutative, meaning that if swapping the numbers around the minus sign will change the difference:
+"a - b ≠ b - a"
+
+Non-associativity
+Subtraction is non-associative, which comes up when one tries to define repeated subtraction. In general, the expression
+"a − b − c"
+can be defined to mean either (a − b) − c or a − (b − c), but these two possibilities lead to different answers. To resolve this issue, one must establish an order of operations, with different orders yielding different results.
+
+Predecessor
+In the context of integers, subtraction of one also plays a special role: for any integer a, the integer is the largest integer that is smaller than a, also known as the predecessor of a.
+
+Related pages 
+ Addition
+ Division (mathematics)
+ Multiplication
+ Negative number
+ Order of operations
+
+References 
+
+Arithmetics

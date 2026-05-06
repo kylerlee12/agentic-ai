@@ -1,0 +1,5 @@
+# Hacksaw
+
+A hacksaw is a tool for sawing. A hacksaw is designed for cutting materials like very thin metals and plastic. It has a handle on one end, and can be either pushed or pulled across the object being cut. There are manual and electric hacksaws.
+
+Cutting tools

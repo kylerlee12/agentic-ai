@@ -1,0 +1,7 @@
+FEniCS is a Python library for solving PDEs using the finite element method.
+A finite element mesh divides a geometry into small elements for computation.
+The heat equation: ∂u/∂t = α ∇²u.
+Boundary conditions must be applied to solve PDEs.
+Newton's second law: F = m * a.
+Stress = Force / Area
+

@@ -1,0 +1,24 @@
+RVE HOMOGENIZATION THEORY
+
+Representative Volume Element (RVE): smallest volume that represents the average behavior of a heterogeneous material.
+
+Periodic homogenization (linear elasticity):
+- Apply periodic boundary conditions on the unit cell.
+- Solve cell problems (auxiliary problems) for each macroscopic strain component.
+- Homogenized stiffness C_eff = volume average of (sigma / epsilon) or computed from the cell solutions.
+- Effective Young's modulus E_eff and Poisson's ratio nu_eff derived from C_eff.
+
+Inputs for RVE analysis:
+- Mesh file (from Gmsh)
+- Material 1 (matrix): E1, nu1
+- Material 2 (inclusion): E2, nu2
+- Volume fraction (implicit from mesh geometry)
+
+Outputs:
+- E_eff: effective Young's modulus (GPa)
+- nu_eff: effective Poisson's ratio
+- G_eff: effective shear modulus
+- K_eff: effective bulk modulus
+
+Rule of mixtures (upper bound): E_eff <= vf*E2 + (1-vf)*E1 for stiffness.
+Voigt/Reuss bounds give approximate range.

@@ -1,0 +1,16 @@
+# OpenOffice.org
+
+OpenOffice.org was a free open source office suite. The free software project was hosted by Sun Microsystems and then Oracle Corporation and it was based on the older StarOffice software that was created by Sun Microsystems. It was available for many different operating systems, including Microsoft Windows, Linux, OS X, FreeBSD and Solaris; and was meant to be an alternative to Microsoft Office. It supported Microsoft Office file formats as well as its own OpenDocument format.
+
+The ".org" part of the previous name OpenOffice.org was there because OpenOffice is already trademarked. It was often called "OOo" for short.
+
+In January 2010, Oracle Corporation bought Sun Microsystems, which developed OpenOffice.org until that point. In September 2010, a large part of the developers created The Document Foundation and forked the project into the new LibreOffice project because, among other reasons, they were not certain if the development would be successful under Oracle management. In April 2011, Oracle stopped development of OpenOffice.org and laid off the remaining development team. A few months later, it donated the existing source code and trademarks to the Apache Foundation, which released the first version of Apache OpenOffice.
+
+Parts 
+OpenOffice is a collection of applications that work together closely to provide the features expected from a modern office suite. Many of the parts are designed to be alternatives to those available in Microsoft Office. The parts available include:
+
+Other websites
+
+References 
+
+Office suites

@@ -1,0 +1,27 @@
+# Centripetal force
+
+Centripetal acceleration is a force that acts on a body that revolves around a centre of a circular path. This force keeps the body in circular motion. Newton's first law is that a moving object will continue in its motion in a straight path unless acted on by an external force. 
+
+When you hold a rope with an object attached to it, and spin it in a circular motion around the hand of the person holding the rope, the rope becomes tight and keeps the body from flying away. This force acts towards the center of motion, not away from it. 
+
+An object changes direction, but may maintain a constant speed, if acted upon by a centripetal acceleration. In such a case, we know from its angular frequency that . From Newton's second law we know that force equals mass times acceleration. Here acceleration is the negative of the radius coming from the centre of the circular motion. 
+
+In this formula, think that the centripetal force and the centripetal momentum are the same thing because they are both measured in Newtons. 
+
+If, however, the angular frequency is not constant (as might be the case in a roller-coaster ride) then does vary with respect to time. Here 
+
+ 
+
+Thus 
+
+ 
+
+as and , which we know from the angular frequency.
+
+Geometric proof for uniform circular motion
+
+In the figure to the right we define the displacement vector to represent motion in a circle. The magnitude of is denoted as and represents the radius of the particle's orbit.
+ 
+
+Force
+Mechanics

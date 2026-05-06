@@ -1,0 +1,62 @@
+# List of physics topics
+
+A
+Air resistance
+
+C
+Compression --Critical angle -- Colour filter -- Concave lens -- Convex lens
+
+D
+Diffraction -- Density (distance)--(displacement)
+
+E
+Electromagnetic spectrum -- Energy --
+
+F
+Fluid friction -- Focus -- Force sensor -- Frequency -- Friction --
+Flotation
+
+G
+Gamma ray -- Gravity
+
+I
+Inertia -- Interference
+
+K
+Kinetic energy
+
+L
+Lamp-housing -- Laser pointer -- Lens -- Longitudinal wave -- Longitudinal wave model (Crova's disc) --
+
+M
+Moment of inertia
+
+N
+Normal -- Normal force -- Newton's laws of motion
+
+O
+Oscilloscope - Overhead projector
+
+P
+Plane mirror -- Potential energy -- Prism
+
+R
+Rarefaction -- Ray box -- Reflection -- Refraction -- Ripple tank --
+relative density refleaction of light through prism
+
+S
+Signal generator -- Slinky -- Slit plate -- Spring -- String theory -- Sound -- Statistical mechanics
+
+T
+Tension -- Translucent screen -- Transverse wave -- Transverse wave model --
+
+V
+Vibration -- Velocity
+
+W
+wave -- Wave speed -- Waveform -- Wavefront -- Wavelength --
+
+Y
+Young's double-slit experiment
+
+Science-related lists

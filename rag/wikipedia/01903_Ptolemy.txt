@@ -1,0 +1,25 @@
+# Ptolemy
+
+Claudius Ptolemy ( ; ; – ) was a Greek who probably lived and worked in Alexandria, Egypt. He is famous for his work on astronomy and geography. Very little is known about his personal life.
+
+He was an astronomer, mathematician, and geographer. He described in his writing the Greek geocentric view of the universe. Earlier Greek philosophers changed the old assumption of a flat Earth below a "vault of the heavens". They substituted a spherical Earth surrounded by a Celestial sphere. Ptolemy built these two spheres into a system of nested spheres. He also thought out and described the apparent motions of the planets as they were known in his time.
+
+Ptolemy explained and extended Hipparchus's system of epicycles and eccentric circles to explain the Earth-centered theory of the world. Ptolemy's system involved at least 80 epicycles to explain the motions of the Sun, the Moon, and the five planets known in his time. He believed the planets and sun moved around the Earth in this order: Mercury, Venus, Sun, Mars, Jupiter, Saturn.
+
+This system became known as the Ptolemaic system. It predicts the positions of the planets well enough for naked-eye observations, so it seemed accurate at the time. This is described in his book Mathematical Syntaxis (widely called the Almagest), a thirteen-book mathematical treatment of the phenomena of astronomy. It contains a wide variety of information ranging from earth conceptions to sun, moon, and star movement as well as eclipses and an explanation of the length of months. The Almagest also included a star catalog containing 48 constellations, using the names we still use today.
+
+In addition to his well-known works in astronomy, Claudius Ptolemy was important in the history of geography and cartography (making maps). He was influential up to the 16th century. Then his ideas were disproved by Nicolaus Copernicus. Ptolemy knew that the Earth is a sphere. Ptolemy's is the first known projection of the sphere onto a plane. His Geography remained the main work on the subject until the time of Christopher Columbus. But he had Asia extending much too far east, which may have been a factor in Columbus's decision to try to reach India by sailing west from Europe.
+
+The Ptolemaic explanation of the motions of the planets was the accepted wisdom until the Polish scholar Copernicus proposed a Sun-centered (heliocentric) view in 1543. Though the heliocentric idea is correct, its predictions were not better than Ptolemy's until Kepler's Laws were added.
+
+Ptolemy may not actually have believed in the reality of his system. He may have thought of it only as a method of calculating positions.
+
+Related pages 
+Geocentrism
+
+Notes 
+
+100 births
+160s deaths
+Ancient Greek astronomers
+Greek geographers

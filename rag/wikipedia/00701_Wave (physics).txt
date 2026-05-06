@@ -1,0 +1,45 @@
+# Wave (physics)
+
+A wave is a kind of oscillation (disturbance) that travels through space and matter. Wave motions transfer energy from one place to another.
+
+Examples 
+Waves are found everywhere in the natural world. Examples of waves are:
+ Sound
+
+ Water waves
+ Seismic waves (earthquakes)
+ Electromagnetic waves
+ Light waves
+ Radio waves
+
+Properties 
+
+Waves have properties that can be measured. All waves can be pictured by adding sine waves.
+
+Sine waves can be measured too. The shape of a sine wave is given by its amplitude, phase, wavelength and frequency. The speed that the sine wave moves can be measured. The amplitude and wavelength of the sine wave are shown in the picture.
+
+The highest point on a wave is called the crest. The lowest point is called the trough. The crest of a wave and the trough of a wave are always twice the wave's amplitude apart from each other. The part of the wave halfway in between the crest and the trough is called the baseline.
+
+Complicated waveforms (like the sound waves of music) can be made by adding up sine waves of different frequencies. This is how mp3 audio files are converted from their compressed form into the music we can hear. Complex waves can be separated into sine waves by Fourier analysis.
+
+Waves and matter 
+Some waves can move through matter while others cannot. For instance, some waves can move through empty space, light waves for example. Sound waves, on the other hand, cannot move through empty space. Inherently, all waves carry energy from one place to another when they move. In some applications of technology, waves may carry meaningful information from one place to another, such as news on the radio. 
+
+Usually, after a wave moves through matter, the matter is the same as it was before the wave was introduced, though in some cases, matter can be affected by waves traveling through it. In 1922, Louis de Broglie found out that all waves are also particles, and all particles are also waves.
+
+Types 
+In matter:
+ Transverse wave: the vibrations of particles are perpendicular ⊥ to the direction of travel of the wave. Transverse waves have crests and troughs. Wave crests and troughs move along a travelling transverse wave.
+ Longitudinal wave: the vibrations of particles are parallel to the direction of travel of wave. Longitudinal waves have compressions and rarefactions. Compressions and rarefactions move along a travelling longitudinal wave.
+ Standing wave: a wave that remains in a constant position.
+ Travelling wave: The blue waves move off to the right. They are traveling waves. The red waves do not move. They are standing waves.
+ Solitary wave or soliton: Solitary waves were first observed in a river channel in 1834. Something gets a bulge of water starting moving up the channel and the bulge on the surface of the water continues to move up the stream. 
+Light waves can move through space. Light is different from wind or water because light sometimes acts like waves and sometimes it acts as little bits called "particles." The nature of light is a big part of quantum mechanics.
+
+Related pages
+ List of wave topics
+ Wave equation
+
+Notes 
+
+Wave physics

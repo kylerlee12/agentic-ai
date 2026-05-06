@@ -1,0 +1,19 @@
+# Light year
+
+A light year (symbol: ly) is the distance that light travels in empty space in one year. Since the speed of light is about 300,000 km per second (about 186,000 miles per second), then a light year is 9.46 trillion kilometers (about 5.87 trillion miles), for AU, one light year is 63,241 AU. A light year is not a length of time.
+
+The light year is used in astronomy because the universe is huge. Space objects such as stars and galaxies may be hundreds, thousands or millions of light years away.
+
+Example
+Think of a star at a distance of 100 light years from us on Earth. Light leaves the star and takes 100 years to get to us. When we see the star's light, we are seeing that star as it was 100 years ago.
+
+Similar distance measurements
+Light minute - The distance that light travels in one minute (about 18,000,000 km per minute, or 11,160,000 miles per minute).
+For example, our Sun is about 8 light minutes from Earth
+Light second - The distance that light travels in one second (about 300,000 km per second, or 186,000 miles per second)
+For example, our Moon is about 1¼ light seconds from Earth
+
+References
+
+Units of length
+Astronomical distances

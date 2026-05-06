@@ -1,0 +1,28 @@
+# Kinetic energy
+
+Kinetic energy is the energy that an object has because of its motion. This energy can be converted into other kinds, such as gravitational or electric potential energy, which is the energy that an object has because of its position in a gravitational or electric field.
+
+Difference between Kinetic & Potential Energy 
+Kinetic Energy is the maximum amount of work a moving body due to its motion can do, whereas Potential energy is the maximum amount of work a body can do due to its configuration or position in a field force. Kinetic Energy is valid for all sorts of forces as seen from this derivation.
+
+but Potential Energy is not as can be seen here
+
+which clearly suggests that only conservative forces can have potential energy associated with them; see conservation of energy.
+
+Translational kinetic energy
+The translational kinetic energy of an object is:
+
+where
+ is the mass (resistance to linear acceleration or deceleration);
+ is the linear velocity.
+
+Rotational kinetic energy
+The rotational kinetic energy of an object is:
+
+where
+ is the moment of inertia (resistance to angular acceleration or deceleration, equal to the product of the mass and the square of its perpendicular distance from the axis of rotation);
+ is the angular velocity.
+
+Energy
+Mechanics
+Basic physics ideas

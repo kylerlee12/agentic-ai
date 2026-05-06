@@ -1,0 +1,68 @@
+# Circle
+
+A circle, also known as a nought, is a round, two-dimensional shape. All points on the edge of the circle are at the same distance from the center.
+
+The radius of a circle is a line from the center of the circle to a point on the side. Mathematicians use the letter for the length of a circle's radius. The center of a circle is the point in the very middle. It is often written as .
+
+The diameter (meaning "all the way across") of a circle is a straight line that goes from one side to the opposite and right through the center of the circle. Mathematicians use the letter for the length of this line. The diameter of a circle is equal to twice its radius ( equals times ):
+
+The circumference (meaning "all the way around") of a circle is the line that goes around the center of the circle. Mathematicians use the letter for the length of this line.
+
+The number (written as the Greek letter pi) is a very useful number. It is the length of the circumference divided by the length of the diameter ( equals divided by ). As a fraction the number is equal to about or (which is closer) and as a number it is about .
+
+The area, , inside a circle is equal to the radius multiplied by itself, then multiplied by ( equals times times ).
+
+Calculating π
+ can be measured by drawing a circle, then measuring its diameter () and circumference (). This is because the circumference of a circle is always equal to times its diameter.
+
+ can also be calculated by only using mathematical methods. Most methods used for calculating the value of have desirable mathematical properties. However, they are hard to understand without knowing trigonometry and calculus. However, some methods are quite simple, such as this form of the Gregory-Leibniz series:
+
+While that series is easy to write and calculate, it is not easy to see why it equals . A much easier way to approach is to draw an imaginary circle of radius centered at the origin. Then any point whose distance from the origin is less than , calculated by the Pythagorean theorem, will be inside the circle:
+
+Finding a set of points inside the circle allows the circle's area to be estimated, for example, by using integer coordinates for a big . Since the area of a circle is times the radius squared, can be approximated by using the following formula:
+
+Calculating measures of a circle
+
+Area
+Using the radius: 
+
+Using the diameter: 
+
+Using the circumference:
+
+Circumference
+Using the radius: 
+
+Using the diameter: 
+
+Using the area:
+
+Diameter
+Using the radius: 
+
+Using the circumference: 
+
+Using the area:
+
+Radius
+Using the diameter: 
+
+Using the circumference: 
+
+Using the area:
+
+Related pages
+ Semicircle
+ Sphere
+ Squaring the circle
+ Pi
+ Tau
+
+References
+
+Other websites
+
+ Calculate the measures of a circle online
+
+Shapes
+Conic sections

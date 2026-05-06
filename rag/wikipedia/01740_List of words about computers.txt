@@ -1,0 +1,290 @@
+# List of words about computers
+
+A
+ Adobe
+ Acrobat
+ Algorithm
+ AMD
+ Android
+ API
+ Apple
+ Application
+ Analog
+
+B
+
+ Boot
+ binary
+ BIOS
+ bitcoin
+ byte
+ bot
+ Botnet
+ Browser
+
+C 
+ C programming language
+ Cable
+ Configuration
+ Cache memory
+ Captcha
+ Connection
+ Control
+ Cookie
+ C++
+ Computer
+
+D
+ data
+ database
+ datalake
+ Debian
+ decompress
+ desktop
+ dialer
+ digital
+ document
+ disk operating system (redirect (or disambig) from DOS)
+ download
+
+E
+ ENIAC Electronic Numerical Integrator and Calculator
+ electricity
+ email
+ email attachment
+ Encarta encyclopedia
+ Epiphany web browser
+ End User License Agreement (redirect from EULA)
+ Explorer
+ ext2 filesystem type
+ ext3 filesystem type
+
+F
+ File allocation table (disambiguation from FAT or fat)
+ FAT16 filesystem
+ FAT32 filesystem
+ file
+ file types by ending
+ filesharing
+ filesystem
+ firewall
+ folder
+ footnotes
+ format
+ FreeBSDK
+ freeware
+ FTP
+ Facebook
+ function
+ font
+
+G
+ gigabyte (redir from gb)
+ GIMP
+ Gmail
+ Gnome
+ Google
+ GNU
+ GnuPG
+ GPU
+ Google Nest
+
+H
+ hacker
+ hard disk (redirects from hard drive, hard disk drive, hard disk)
+ hardware
+ Hash function
+ HDMI
+ home page
+ HTML
+ HTTP
+ HTTP Cookie
+
+I
+ Intel
+ Icons
+ Input device
+ Internet
+ Integrated circuit-IC
+
+J
+
+ Java
+ JavaScript
+ J#
+
+K
+ KDE*
+ kernel
+ keyboard
+ key
+ keyword
+
+L
+ laptop
+ licensing examples for computer software
+ link
+ Linux
+ Lavasoft
+ Live CD
+ LibreOffice
+
+M
+ Macintosh
+ Mac OS
+ Mac OS X
+ Malware
+Mainframe Computer 
+ Mandrake Linux
+ Martus
+ md5
+ media
+ megabyte (redir or disamb from mb)
+ Microsoft
+ modify
+ monitor
+ Motherboard
+ mouse
+ Mozilla web browser
+ Mozilla Firefox web browser
+ Modem
+ mp4
+ mpeg-4
+
+N 
+
+ NTFS filesystem type
+ Netscape
+ Netscape Navigator web browser
+ network
+ NNTP
+ non-commercial
+ notebook computer
+ notepad
+ Nvidia
+
+O
+ ogg file format for multimedia
+ OpenOffice.org
+ Online
+ Offline
+ Open Site
+ open source
+ Opera web browser
+ operating system
+ operating systems, a list
+
+P
+ page
+ Perl
+ personal computer (PC)
+ Petabyte
+ pdf or more likely PDF
+ peer to peer, P2P
+ PGP
+ PHP
+ proprietary
+ piracy
+ pirate
+ plug-in
+ Python
+ popup
+ printer
+ privacy
+ program
+ program release
+ Python
+ PRINT
+ Pixel
+
+Q
+ QNX
+ QuickBasic
+ QuickTime.
+ QWERTY
+
+R
+ Random_access_memory(redirect from RAM)
+ ReactOS
+ Read-only_memory(Redirect from ROM)
+ RedHat
+ Reiser FS filesystem type
+ root
+ RSA
+ Recycle Bin
+ Reboot
+ RISC reduced instruction set computer
+
+S
+ scan
+ search engine
+ security
+ server
+ shared source
+ shareware
+ software
+ spam
+ spamming
+ Spreadsheet
+ spyware
+ super computer
+ super user
+ surfing the internet
+ Suse
+ SDK
+ SSD
+ system
+ synergy (synergistic)
+
+T
+ training for computers
+ Trojan horse
+ Terabyte (TB)
+ Tablet
+
+U
+ Ubuntu
+ undo
+ UNIX
+ update
+ upload
+ user
+ USB
+
+Vvv
+
+ version
+ virtual community
+ Visual Studio
+ Visual Basic
+ virus
+ Vulnerability
+ VPN
+
+W
+ Windows
+ Wine (software)
+Wi-Fi
+
+X
+ Xine
+ XML
+ x86, x32(processor)
+ x86-64, x64(processor architecture)
+
+Y
+ Yahoo!
+ Yotabyte
+
+Z
+ Z (file format)
+Zoom in - Zoom out
+ZIP
+Zettabyte(ZB)
+
+Other websites 
+ A Gnu Dictionary of Computing - downloadable
+
+Computing
+Computer-related lists
+Computers

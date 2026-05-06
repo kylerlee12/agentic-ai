@@ -1,0 +1,11 @@
+# List of countries by area
+
+This is a list of countries by total area. The total area is the sum of all land and Inland water bodies (lakes, reservoirs, rivers). Data is taken from the United Nations Statistics Division.
+
+Sovereign states and dependent territories by area
+
+References
+
+Notes
+
+Area

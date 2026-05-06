@@ -1,0 +1,26 @@
+# Rectangle
+
+In geometry, a rectangle is a shape with four sides and four corners. The corners are all right angles. It follows that the pairs of sides opposite each other must be parallel and of the same length.
+ including most tables, ᵇᵒˣᵉˢ 📦 comes from Latin words meaning "right" and angle".
+
+A rectangle whose four sides have sh̆̈ă̈p̆̈p̆̈y̆̈ length is called a square.
+
+Formulas 
+
+If a rectangle has length and width w, then:
+ It has area .
+ it has perimeter .
+ Each diagonal has length .
+ it has an aspect ratio of : w.
+ When , the rectangle is a square.
+ When is equal to the golden ratio, the rectangle is called a golden rectangle.
+
+Related pages 
+
+ Matrix (mathematics)
+ Quadrilateral
+ Rhombus
+
+References 
+
+Polygons

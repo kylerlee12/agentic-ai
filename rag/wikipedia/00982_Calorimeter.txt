@@ -1,0 +1,6 @@
+# Calorimeter
+
+A calorimeter is a tool that measures the amount of thermal energy contained in a substance, or released in a reaction. A commonplace use is to measure heat of combustion. 
+
+Laboratory equipment
+Measuring tools

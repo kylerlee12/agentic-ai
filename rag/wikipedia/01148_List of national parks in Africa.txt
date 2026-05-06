@@ -1,0 +1,297 @@
+# List of national parks in Africa
+
+Algeria
+El Kala National Park
+Tasssili N'Ajjer National Park
+
+Angola
+Ambriz Game Reserve
+Bicuari National Park
+Cameia National Park
+Cangandala National Park
+Iona National Park
+Kisama National Park
+Luenge National Park
+Luiana National Park
+Longa-Mavinga National Park
+Mucusso National Park
+Mupa National Park
+Namibe Game Reserve
+Quiama National Park
+
+Benin
+Pendjari National Park
+W National Park
+
+Botswana
+Central Kalahari Game Reserve
+Chobe National Park
+Gemsbok National Park
+Khutse Game Reserve
+Mabuasehube Game Reserve
+Makgadikgadi Pans Game Reserve
+Mashatu Game Reserve
+Moremi Game Reserve
+Nxai Pan National Park
+
+Burkina Faso
+Arli National Park
+Po National Park
+W National Park
+
+Cameroon
+Benoue National Park
+Korup National Park
+
+Central African Republic
+St. Floris National Park
+Banigui-Bangoran National Park
+
+Chad
+Manda National Park
+Zakouma National Park
+
+Congo (Brazzaville)
+Nouabalé-Ndoki National Park
+Parc National De Odzala
+
+Congo (Zaire)
+Epulu Reservation
+Garamba National Park
+Kahuzi-Biega National Park
+Kundelungu National Park
+Maiko National Park
+L'Upemba National Park
+Salonga National Park
+Virunga National Park
+Kahuzi-Biega National Park
+
+Egypt
+Abu Galum Wildlife Reserve
+Ahrash Protected Area
+Ashtum El Gamil Nature Reserve
+Elba National Park
+El Hassana Dome
+Lake Burullus
+Lake Qarun Wetland
+Nabq Marine Reserve
+Nile Islands
+Omayed Protected Area
+Petrified Forest Protected Area
+Ras Mohamed Marine Reserve
+Saluga & Ghazal Wildlife Reserves
+Sannur Cave
+St. Catherine National Park
+Taba Wildlife Reserve
+Wadi Alaqi Nature Reserve
+Wadi Digla Wildlife Reserve
+Wadi El Rayan Nature Reserve
+Wadi El Assuti Nature Reserve
+Zaranik Protected Area
+
+Equatorial Guinea
+Monte Alen Park
+
+Ethiopia
+Abijatta-Shalla Lakes National Parks
+Awash National Park
+Bale Mountains National Park
+Mago National Park
+Omo National Park
+Nechi Sar National Park
+Semien Mountains National Park
+
+Gambia
+Abuko National Park
+Bijilo National Park
+Kiang West National Park
+
+Gabon
+Okanda National Park
+Petit Loango National Park
+Wonga-Wongu National Park
+
+Ghana
+Owabi Wildlife Sanctuary
+Mole National Park
+Kujani Game Reserve
+Shai Hills Game Reserve
+
+Ivory Coast (Côte d'Ivoire)
+Marahoué National Park
+Comoé National Park
+Taï National Park
+Mt. Péko National Park
+Azagny National Park
+Banco National Park
+Mt. Nimba National Park
+Aboukuamekro Reserve
+Iles Ethoiles National Park
+Mt. Sangbé National Park
+
+Kenya
+Aberdare National Park
+Amboseli National Park
+Lake Nakuru National Park
+Malindi-Watamu Marine Reserve
+Marsabit National Park
+Masai Mara Game Reserve
+Meru National Park
+Mt Kenya National Park
+Nairobi National Park
+Samburu Nature Reserve
+Shaba National Reserve
+Sibiloi National Park
+Tsavo National Park
+
+Madagascar
+Isalo
+Marojejy National Park
+
+Malawi
+Cape Maclear National Park
+Kasungu National Park
+Lengwe National Park
+Liwonde National Park
+Majete Game Reserve 
+Mwabve Game Reserve
+Nkhotakota Game Reserve
+Nyika Plateau National Park
+Vwaza Marsh Game Reserve
+
+Mali
+Bouche du Baoule
+
+Mauritania
+Banc d'Arguin
+
+Morocco
+Massa National Park
+
+Mozambique
+Gile National Park
+Zinave National Park
+
+Namibia
+Etosha National Park
+Khaudom Game Reserve
+Mahango Game Reserve
+Namib-Naukluft National Park
+Skeleton Coast Park
+Waterberg National Park
+West Caprivi Game Reserve
+
+Rwanda
+Parc National des Volcans
+
+Senegal
+Djoudj National Park
+Basse Casamance National Park
+Langue de Barbarie National Park
+Niokolo-Koba National Park
+Sine Saloum National Park
+
+Sierra Leone
+Outamba-Kilimi National Park
+Tiwai Island Wildlife Sanctuary
+
+Somali Republic (Somalia)
+Kismayu National Park
+Hargeysa National Park
+
+South Africa
+Addo Elephant National Park
+Agulhas National Park
+Augrabies Falls National Park
+Bontebok National Park
+Golden Gate Highlands National Park
+Kainji Gemsbok National Park
+Karoo National Park
+Kgalagadi Transfrontier Park
+Knysna National Lake Area
+Kruger National Park
+Madikwe Game Reserve
+Marakele National Park
+Mountain Zebra National Park
+Namaqua National Park
+Richtersveld National Park
+Table Mountain National Park
+Tankwa Karoo National Park
+Tsitsikamma National Park
+Vaalbos National Park
+Vhembe-Dongola National Park
+West Coast National Park
+Wilderness National Park
+
+Sudan
+Boma National Park
+Dinder National Park
+
+Swaziland
+Malolotja National Park
+Mlawula National Park
+Mantenga National Park
+Hawane National Park
+
+Tanzania
+Arusha National Park
+Gombe Stream National Park
+Katavi National Park
+Lake Manyara National Park
+Mahale Mountains National Park
+Mkomazi National Park
+Ngorongoro Conservation Area
+Ruaha National Park
+Selous Game Reserve
+Serengeti National Park
+Tarangire National Park
+Udzungwa Mountain National Park
+
+Togo
+Fazao National Park
+Kéran National Park
+Fosse aux Lions
+
+Uganda
+Ajai Game Reserve
+Bokora Corridor Game Reserve
+Bugundu Game Reserve
+Bwindi Impenetrable National Park
+Kabalega Falls National Park
+Karuma Game Reserve
+Katonga Game Reserve
+Kibale Forest Primate Reserve
+Kidepo Valley National Park
+Kigezi Game Reserve
+Lake Mburo National Park
+Mgahinga Gorilla National Park
+Mount Elgon National Park
+Murchison Falls National Park
+Queen Elizabeth National Park
+Rwenzori Mountains National Park
+Semuliki National Park
+Toro Game Reserve
+
+Zambia
+Kafue National Park
+Kasanka National Park
+Lochinvar National Park
+Luangwa National Park
+Nsumbu National Park
+Victoria Falls National Park
+Zambezi National Park
+
+Zimbabwe
+Cecil Kop National Park
+Chimanimani National Park
+Chizarira National Park
+Hwange National Park
+Gonareshou National Park
+Mana Pools National Park
+Matobo National Park
+Matusadona National Park
+Matopos National Park
+Tshabalala National Park
+
+parks
+Africa

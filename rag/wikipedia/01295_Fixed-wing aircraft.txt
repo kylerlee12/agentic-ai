@@ -1,0 +1,24 @@
+# Fixed-wing aircraft
+
+A fixed-wing aircraft is a kind of aircraft. An aircraft is a machine that can fly, but is heavier than air. Fixed-wing aircraft are sometimes called airplanes, aeroplanes or sometimes just "planes". All fixed-wing aircraft have wings that use forward airspeed to generate lift. Gliders are fixed-wing aircraft that do not have engines.
+
+History
+A steam-powered fixed-wing unmanned aerial vehicle that weighed , was built by John Stringfellow, in Chard, Somerset, England in 1848. It could fly by itself without needing to be dropped from high up. There were gliders before this, but they had to fly by being pushed off a building or hill.
+
+The first man who flew (took off, steered, and landed) a motor-powered aircraft was Orville Wright in 1903 in Kitty Hawk, North Carolina, USA.
+
+Advances in technology have made fixed-wing aircraft more efficient. Things like winglets and more efficient turbofans have helped to do this.
+
+Parts 
+Most fixed-wing aircraft have certain parts in common.
+
+ The wings are the most important part because they are what makes the plane fly. The wings create a force called lift that goes against gravity which makes the plane get off the ground. When air flows around the wing (which happens when the plane moves forward) the wing pushes air down, which in turn pushes the plane up. Lift can also be explained using Bernoulli's principle; since wings are designed so that air goes faster on the top of the wing than on the bottom, the higher pressure on the bottom will push the plane up. Some wings have panels on the back called flaps. Flaps can be extended to make the wing bigger. This makes the wing make more lift, but also more drag. This lets the plane fly slower without stalling, so flaps are often used during takeoff and landing.
+ The tail (also called the vertical stabilizer) is a large flat panel normally at the back of the plane. This helps the plane fly straight. Some planes have more than one tail, like the Antonov An-225. Some planes also have no tail, like the Northrop Grumman B-2 Spirit.
+ Engines push the plane forward. This makes air flow over the wings, which makes the plane fly. Some planes have propellers that the engine turns. Others have jet engines. Some fixed-wing aircraft, such as gliders, don't have engines. Instead they use gravity to give them forward speed.
+ The fuselage is the part of the plane that holds the people and cargo. It is normally shaped like a cylinder. The fuselage might have windows or doors.
+ The landing gear or undercarriage is what supports the plane on the ground. It can be wheels if the plane lands on the ground, or floats if the plane lands in the water. If the plane lands in snow, the landing gear usually has skis. Many planes can retract (bring inside the fuselage) their landing gear to make less drag.
+
+References 
+
+Aircraft
+Aerospace engineering
